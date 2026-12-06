@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steele County: the places that honor veterans &#183; America&#x27;s Silent Valor</title>
+<meta name="description" content="At least 8 places in Steele County, Minnesota, that honor veterans: memorials, parks, posts named for those who served and highways that carry their names, with directions to each one.">
+<link rel="canonical" href="https://routes.americasv.org/steele">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="America's Silent Valor">
+<meta property="og:title" content="Steele County: the places that honor veterans &#183; America&#x27;s Silent Valor">
+<meta property="og:description" content="At least 8 places in Steele County, Minnesota, that honor veterans: memorials, parks, posts named for those who served and highways that carry their names, with directions to each one.">
+<meta property="og:url" content="https://routes.americasv.org/steele">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+.asvr{--navy:#161d2e;--gold:#b8964f;--paper:#faf8f2;--ink:#20222a;--muted:#8a8477;font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--paper);max-width:980px;margin:0 auto;padding:34px 26px 40px}
+.asvr .kick{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700}
+.asvr h1{font-family:'Playfair Display',Georgia,serif;font-size:34px;line-height:1.12;color:var(--navy);margin:8px 0 10px}
+.asvr .lede{font-size:16px;line-height:1.55;margin:0 0 18px;max-width:720px}
+.asvr .map{position:relative;height:430px;border:1px solid #e1dac8;background:#efece4}
+.asvr .map svg.sch{width:100%;height:100%;display:block}
+.asvr .map .leaflet-tile-pane{filter:grayscale(1) contrast(.92) brightness(1.04)}
+.asvr .leaflet-control-attribution svg{display:none!important}
+.asvr .legs{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 6px}
+.asvr .legs a{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:10px 14px;border-radius:3px}
+.asvr .legs a span{color:var(--gold)}
+.asvr .hint{font-size:12.5px;color:var(--muted);margin:0 0 22px}
+.asvr ol{list-style:none;padding:0;margin:0;border-top:2px solid var(--gold)}
+.asvr li{display:grid;grid-template-columns:42px 1fr auto;gap:12px;padding:14px 0;border-bottom:1px solid #e1dac8;align-items:start}
+.asvr .n{width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.asvr .t{font-weight:700;font-size:16px;color:var(--navy)}
+.asvr .w{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-top:2px}
+.asvr .d{font-size:14.5px;line-height:1.5;margin-top:4px}
+.asvr .a{font-size:13px;color:var(--muted);margin-top:3px}
+.asvr .go{font-size:13.5px;font-weight:600;color:var(--navy);white-space:nowrap;text-decoration:none;border-bottom:1px solid var(--gold)}
+.asvr h2{font-family:'Playfair Display',Georgia,serif;font-size:22px;color:var(--navy);margin:30px 0 8px}
+.asvr .roads p{font-size:15px;line-height:1.5;margin:6px 0}
+.asvr .foot{margin-top:28px;font-size:13.5px;line-height:1.55;color:var(--muted)}
+.asvr .foot a{color:var(--navy)}
+.leaflet-container{font-family:inherit}
+.asvr .pin{width:24px;height:24px;border-radius:50%;background:#161d2e;color:#fff;border:2px solid #b8964f;font:700 12px/20px 'Source Sans 3',Arial,sans-serif;text-align:center;box-sizing:border-box}
+@media (max-width:640px){.asvr h1{font-size:27px}.asvr .map{height:340px}.asvr li{grid-template-columns:36px 1fr}.asvr .go{grid-column:2}}
+
+html,body{margin:0;background:#faf8f2}
+.top{background:#161d2e}
+.top .in{max-width:980px;margin:0 auto;padding:12px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px;box-sizing:border-box}
+.top a{color:#fff;text-decoration:none;font:700 12px/1.2 'Source Sans 3',Arial,sans-serif;letter-spacing:2.5px;text-transform:uppercase}
+.top a.home{color:#b8964f}
+.asvr .idx li{grid-template-columns:1fr auto;align-items:center}
+.asvr .idx a.c{text-decoration:none}
+.asvr .idx .w{text-transform:none;letter-spacing:0;font-weight:600;font-size:13.5px;color:#8a8477}
+.pq{display:none;align-items:center;gap:14px;margin:0 0 14px;padding:10px 0;border-top:1px solid #e1dac8;border-bottom:1px solid #e1dac8}
+.pq svg{width:.9in;height:.9in;flex:0 0 .9in}
+.pq p{font-size:12.5px;line-height:1.45;margin:0;color:#20222a}
+.pq b{color:#161d2e}
+@page{size:letter;margin:.45in}
+@media print{
+html,body{background:#fff}
+.top{display:none}
+.asvr{max-width:none;padding:0;background:#fff}
+.asvr .map{height:3.9in;break-inside:avoid;border-color:#ccc}
+.leaflet-control-zoom{display:none}
+.asvr .legs a{background:#fff;color:#161d2e;border:1px solid #161d2e;padding:4px 8px}
+.asvr .legs a span{color:#8a8477}
+.asvr li,.asvr .roads,.asvr .foot{break-inside:avoid}
+.pq{display:flex}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a href="./">All counties</a><a class="home" href="https://americasv.org">americasv.org</a></div></header>
+<div class="asvr">
+<div class="kick">America's Silent Valor &#183; Minnesota</div>
+<h1>Steele County: the places that honor veterans</h1>
+<p class="lede">We count at least 8 in Steele County: memorials, parks, posts named for those who served, and highways that carry their names. Here are the 5 you can visit, in a route of 5 stops and about 11 miles, from Owatonna, the county seat, then Medford. Open it in Google Maps a few stops at a time, or go to any one of them.</p>
+<div class="pq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" shape-rendering="crispEdges"><rect width="37" height="37" fill="#fff"/><path d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM23 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM20 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM21 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM4 12h1v1h-1zM7 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM18 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM25 12h1v1h-1zM27 12h1v1h-1zM5 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM17 13h1v1h-1zM20 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM29 13h1v1h-1zM32 13h1v1h-1zM4 14h1v1h-1zM7 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM25 14h1v1h-1zM28 14h1v1h-1zM29 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM27 15h1v1h-1zM30 15h1v1h-1zM31 15h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM27 16h1v1h-1zM29 16h1v1h-1zM31 16h1v1h-1zM32 16h1v1h-1zM6 17h1v1h-1zM8 17h1v1h-1zM11 17h1v1h-1zM13 17h1v1h-1zM14 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM23 17h1v1h-1zM24 17h1v1h-1zM7 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM16 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM26 18h1v1h-1zM28 18h1v1h-1zM29 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM5 19h1v1h-1zM6 19h1v1h-1zM8 19h1v1h-1zM12 19h1v1h-1zM13 19h1v1h-1zM15 19h1v1h-1zM19 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM26 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM13 20h1v1h-1zM15 20h1v1h-1zM17 20h1v1h-1zM21 20h1v1h-1zM23 20h1v1h-1zM27 20h1v1h-1zM31 20h1v1h-1zM5 21h1v1h-1zM6 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM15 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM22 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM29 21h1v1h-1zM32 21h1v1h-1zM4 22h1v1h-1zM7 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM13 22h1v1h-1zM16 22h1v1h-1zM18 22h1v1h-1zM21 22h1v1h-1zM22 22h1v1h-1zM25 22h1v1h-1zM27 22h1v1h-1zM31 22h1v1h-1zM32 22h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM15 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM21 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM28 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM4 24h1v1h-1zM7 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM14 24h1v1h-1zM16 24h1v1h-1zM20 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM30 24h1v1h-1zM12 25h1v1h-1zM14 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM30 25h1v1h-1zM31 25h1v1h-1zM32 25h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM15 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM31 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM18 27h1v1h-1zM19 27h1v1h-1zM20 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM29 27h1v1h-1zM30 27h1v1h-1zM32 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM14 28h1v1h-1zM16 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM32 28h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM12 29h1v1h-1zM17 29h1v1h-1zM23 29h1v1h-1zM26 29h1v1h-1zM27 29h1v1h-1zM28 29h1v1h-1zM29 29h1v1h-1zM30 29h1v1h-1zM31 29h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM7 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM13 30h1v1h-1zM14 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM23 30h1v1h-1zM24 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM13 31h1v1h-1zM14 31h1v1h-1zM16 31h1v1h-1zM17 31h1v1h-1zM21 31h1v1h-1zM22 31h1v1h-1zM23 31h1v1h-1zM24 31h1v1h-1zM25 31h1v1h-1zM27 31h1v1h-1zM28 31h1v1h-1zM31 31h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM7 32h1v1h-1zM8 32h1v1h-1zM9 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM14 32h1v1h-1zM15 32h1v1h-1zM16 32h1v1h-1zM17 32h1v1h-1zM18 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM24 32h1v1h-1zM25 32h1v1h-1zM28 32h1v1h-1zM31 32h1v1h-1z" fill="#161d2e"/></svg><p>This QR code is on page 1 of the Steele County chapter of America's Silent Valor. It opens this map, with directions to each place: <b>routes.americasv.org/steele</b></p></div><div class="map" id="asvr-map"><svg class="sch" viewBox="0 0 960 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The route between the places"><polyline points="495.1,338.3 517.9,396.0 466.6,319.2 442.1,213.8 454.4,34.0" fill="none" stroke="#b8964f" stroke-width="2.5" stroke-dasharray="7 6"/><circle cx="495.1" cy="338.3" r="12" fill="#161d2e" stroke="#b8964f" stroke-width="2"/><text x="495.1" y="342.3" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" font-family="Arial">1</text><text x="512.1" y="342.3" font-size="12" fill="#5d5a52" font-family="Arial">Owatonna</text><circle cx="517.9" cy="396.0" r="12" fill="#161d2e" stroke="#b8964f" stroke-width="2"/><text x="517.9" y="400.0" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" font-family="Arial">2</text><circle cx="466.6" cy="319.2" r="12" fill="#161d2e" stroke="#b8964f" stroke-width="2"/><text x="466.6" y="323.2" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" font-family="Arial">3</text><circle cx="442.1" cy="213.8" r="12" fill="#161d2e" stroke="#b8964f" stroke-width="2"/><text x="442.1" y="217.8" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" font-family="Arial">4</text><circle cx="454.4" cy="34.0" r="12" fill="#161d2e" stroke="#b8964f" stroke-width="2"/><text x="454.4" y="38.0" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" font-family="Arial">5</text><text x="471.4" y="38.0" font-size="12" fill="#5d5a52" font-family="Arial">Medford</text></svg></div>
+<div class="legs"><a href="https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=44.083660,-93.225847&destination=44.174849,-93.242860&waypoints=44.066376,-93.216343%7C44.089375,-93.237763%7C44.120980,-93.247987" target="_blank" rel="noopener">Stops 1&#8211;5 <span>in Google Maps</span></a></div>
+<p class="hint">The line on the map joins the stops in order; Google Maps finds the roads.</p>
+<ol><li><div class="n">1</div><div><div class="t">Steele County Veterans memorial</div><div class="w">Owatonna</div><div class="d">&#8220;We the people of Steele County honor all veterans and volunteers who served our country in time of war and peace. Remember our prisoners of war. Remember our missing in action.&#8221;</div><div class="a">210 S Cedar Ave, Owatonna</div></div><a class="go" href="https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.083660,-93.225847" target="_blank" rel="noopener">Directions</a></li><li><div class="n">2</div><div><div class="t">Owatonna Veterans Memorial</div><div class="w">Owatonna</div><div class="d">Dedicated by the Moonlighters Exchange Club on Veterans Day 2023, beside the Steele County History Center: the branch stones, the kneeling soldier and the soldier carrying a comrade.</div><div class="a">18th St SE and Austin Rd, Owatonna</div></div><a class="go" href="https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.066376,-93.216343" target="_blank" rel="noopener">Directions</a></li><li><div class="n">3</div><div><div class="t">State Schoolers U.S. Military Memorial</div><div class="w">Owatonna</div><div class="d">For the children of the State Public School, the orphanage, who served in the armed forces.</div><div class="a">540 West Hills Cir, Owatonna</div></div><a class="go" href="https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.089375,-93.237763" target="_blank" rel="noopener">Directions</a></li><li><div class="n">4</div><div><div class="t">The three T-38 Talons</div><div class="w">Owatonna</div><div class="d">Three T-38s in Thunderbird colors, climbing in formation: &#8220;a tribute to the men and women of our Air Forces&#8221;, in memory of R. W. &#8220;Buzz&#8221; Kaplan.</div><div class="a">3440 West Frontage Rd, Owatonna</div></div><a class="go" href="https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.120980,-93.247987" target="_blank" rel="noopener">Directions</a></li><li><div class="n">5</div><div><div class="t">Medford Veterans Memorial</div><div class="w">Medford</div><div class="d">The town&#x27;s memorial with the names of its veterans, 2016.</div><div class="a">3rd St NE and 2nd Ave NE, Medford</div></div><a class="go" href="https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=44.174849,-93.242860" target="_blank" rel="noopener">Directions</a></li></ol>
+<div class="roads"><h2>Also counted</h2><p><b>American Legion Otto T. Lund Post 52</b> (Blooming Prairie). A post named for veterans of the town.</p><p><b>VFW Hugo Matejcek Post 3723</b> (Owatonna). A post named for veterans of the town.</p></div>
+<div class="roads"><h2>On the road</h2><p><b>34th Infantry (Red Bull) Division Highway and Blue Star Memorial Highway (I-35)</b>, through through Medford, Owatonna and Clinton Falls.</p></div>
+<p class="foot">Counted for America's Silent Valor in 2026, from the Historical Marker Database, city and county sources, the American Legion and VFW departments of Minnesota and Minn. Stat. 161.14. Know a place we missed? <a href="https://americasv.org/contact" target="_blank" rel="noopener">Write to us</a>.</p>
+</div>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>(function(){var S=[{"n": 1, "lat": 44.08366, "lon": -93.225847, "name": "Steele County Veterans memorial", "town": "Owatonna"}, {"n": 2, "lat": 44.066376, "lon": -93.216343, "name": "Owatonna Veterans Memorial", "town": "Owatonna"}, {"n": 3, "lat": 44.089375, "lon": -93.237763, "name": "State Schoolers U.S. Military Memorial", "town": "Owatonna"}, {"n": 4, "lat": 44.12098, "lon": -93.247987, "name": "The three T-38 Talons", "town": "Owatonna"}, {"n": 5, "lat": 44.174849, "lon": -93.24286, "name": "Medford Veterans Memorial", "town": "Medford"}];if(!window.L)return;var el=document.getElementById('asvr-map');el.innerHTML='';
+var m=L.map(el,{scrollWheelZoom:false,zoomSnap:0.25});m.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'}).addTo(m);
+var ll=S.map(function(s){return [s.lat,s.lon]});L.polyline(ll,{color:'#b8964f',weight:3,dashArray:'8 7'}).addTo(m);
+S.forEach(function(s){L.marker([s.lat,s.lon],{icon:L.divIcon({className:'',html:'<div class="pin">'+s.n+'</div>',iconSize:[24,24],iconAnchor:[12,12]})}).addTo(m).bindPopup('<b>'+s.n+'. '+s.name+'</b><br>'+s.town);});
+window.__asvMap=m;window.__asvLL=ll;if(ll.length>1){m.fitBounds(ll,{padding:[24,24]});}else{m.setView(ll[0],15);}})();</script>
+<script>(function(){function fit(){var m=window.__asvMap,ll=window.__asvLL;if(!m)return;m.invalidateSize();
+if(ll.length>1){m.fitBounds(ll,{padding:[24,24]});}else{m.setView(ll[0],15);}}
+window.addEventListener('beforeprint',fit);window.addEventListener('afterprint',fit);})();</script>
+</body>
+</html>
